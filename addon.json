@@ -1,0 +1,10 @@
+{
+	"title"		:	"Enemy AC130 Above!",
+	"type"		:	"weapon",
+	"tags"		:	["fun"],
+	"ignore"	:	[
+		"*.png",
+		"*.jpg",
+		"*.gma"
+	]
+}
